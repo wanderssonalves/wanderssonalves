@@ -2,13 +2,12 @@
 
 # Wandersson Alves
 
-**Desenvolvedor Full Stack, Mobile & Desktop**
+**Full Stack, Mobile & Desktop Developer**
 
 <p>
   <samp>
-    <a href="https://www.99freelas.com.br/user/WandersonFreelas">99Freelas</a> ·
     <a href="https://wanderssonalves.github.io/universal-emu/">Universal_Emu</a> ·
-    <a href="https://github.com/wanderssonalves?tab=repositories">Repositórios</a>
+    <a href="https://github.com/wanderssonalves?tab=repositories">Repositories</a>
   </samp>
 </p>
 
@@ -16,22 +15,22 @@
 
 ---
 
-### Sobre mim
+### About Me
 
-Desenvolvedor focado em construir aplicações completas, rápidas e bem estruturadas — do backend e banco de dados à interface final em Web, Desktop e Mobile.
+Software developer focused on building complete, fast, and well-structured applications — from backend APIs and databases to polished Web, Desktop, and Mobile interfaces.
 
-- **Web Full Stack:** Sistemas modernos com **Next.js**, **React**, **TypeScript**, **Node.js**, **Prisma ORM** e **PostgreSQL**.
-- **Desktop & Mobile Multiplataforma:** Aplicativos nativos e fluidos com **Flutter**, **Dart** e integração de alto desempenho em **Rust**.
-- **IA & Automação:** Integração de copilotos inteligentes, automações e fluxos em **Python**.
+- **Full Stack Web:** Modern web applications using **Next.js**, **React**, **TypeScript**, **Node.js**, **Prisma ORM**, and **PostgreSQL**.
+- **Cross-Platform Desktop & Mobile:** Native-feeling apps built with **Flutter**, **Dart**, and high-performance **Rust** integrations.
+- **AI & Automation:** Intelligent copilots, workflows, and automation scripts powered by **Python**.
 
 ---
 
-### Projetos em Destaque
+### Featured Projects
 
-| Projeto | Descrição | Stack |
+| Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[Universal_Emu](https://github.com/wanderssonalves/universal-emu)** | Hub modular de emulação multiplataforma (Windows & Android) com motor nativo, renderização OpenGL e suporte a RetroAchievements. ([Site Oficial](https://wanderssonalves.github.io/universal-emu/)) | `Rust` `Flutter` `Dart` `Libretro` `OpenGL` |
-| **Clarify** *(Privado)* | Plataforma full-stack de gestão financeira pessoal e empresarial com múltiplas contas, parcelamentos, controle de estoque, alertas via WhatsApp, Copiloto IA multimodal e relatórios Excel. | `Next.js 15` `React 19` `TypeScript` `Prisma` `PostgreSQL` |
+| **[Universal_Emu](https://github.com/wanderssonalves/universal-emu)** | Modular cross-platform emulation hub (Windows & Android) featuring a native engine, OpenGL rendering, and RetroAchievements support. ([Website](https://wanderssonalves.github.io/universal-emu/)) | `Rust` `Flutter` `Dart` `Libretro` `OpenGL` |
+| **Clarify** *(Private)* | Full-stack personal and business financial management platform with multi-account tracking, installments, inventory control, WhatsApp alerts, multimodal AI Copilot, and Excel reports. | `Next.js 15` `React 19` `TypeScript` `Prisma` `PostgreSQL` |
 
 ---
 
@@ -53,5 +52,5 @@ Desenvolvedor focado em construir aplicações completas, rápidas e bem estrutu
 ---
 
 <div align="center">
-  <sub>Disponível para projetos freelance e oportunidades em desenvolvimento Web, Mobile e Desktop.</sub>
+  <sub>Open to freelance projects and opportunities in Web, Mobile, and Desktop development.</sub>
 </div>
